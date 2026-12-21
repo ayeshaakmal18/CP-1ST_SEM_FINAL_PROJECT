@@ -1,0 +1,8 @@
+Mercury|4879|57.9|88|#A8A29E|The smallest planet. One year lasts only 88 days.
+Venus|12104|108.2|224.7|#E7B76A|The hottest planet, because thick clouds trap heat.
+Earth|12756|149.6|365.2|#3B82F6|The only planet known to support life.
+Mars|6792|228|687|#D9603B|The Red Planet. It has the giant volcano Olympus Mons.
+Jupiter|142984|778.5|4331|#C9A27E|The largest planet. Its Great Red Spot is a huge storm.
+Saturn|120536|1432|10747|#E3CF8F|Famous for rings made of ice and rock.
+Uranus|51118|2867|30589|#7DD3E0|It spins tipped over on its side.
+Neptune|49528|4515|59800|#4263D6|The farthest planet, with very strong winds.
